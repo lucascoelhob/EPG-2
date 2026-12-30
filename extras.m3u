@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AdultSwim.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/AdultSwim.br.webp" group-title="CANAIS: VARIEDADES",Adult Swim FHD
+http://airloo.click:8880/20264972071740/185660543698/955834
+#EXTINF:-1 tvg-id="AdultSwim.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/AdultSwim.br.webp" group-title="CANAIS: VARIEDADES",Adult Swim HD
+http://airloo.click:8880/20264972071740/185660543698/955835
+#EXTINF:-1 tvg-id="AdultSwim.br" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/AdultSwim.br.webp" group-title="CANAIS: VARIEDADES",Adult Swim SD
+http://airloo.click:8880/20264972071740/185660543698/955836
