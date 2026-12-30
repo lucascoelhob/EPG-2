@@ -1,0 +1,48 @@
+name: Atualizar EPG
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-epg
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar guia
+        env:
+          EPG_URL: "https://vinnyoliveira.github.io/epg-br/epg-rich-24h.xml"
+          PASTA_SAIDA: "canais"
+        run: python converter_epg.py
+
+      - name: Atualizar lista de canais
+        continue-on-error: true
+        run: python converter_m3u.py
+
+      - name: Salvar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A canais/
+          if git diff --cached --quiet; then
+            echo "Sem alterações."
+          else
+            git commit -m "chore: atualiza EPG"
+            git pull --rebase origin main
+            git push
+          fi
