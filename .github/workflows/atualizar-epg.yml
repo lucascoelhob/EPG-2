@@ -35,7 +35,7 @@ jobs:
         run: python converter_m3u.py
       
       - name: Gerar lista m3u
-        run: |
+        run: python gerar_lista.py
           mkdir -p canais
           (cat Canais_ao_vivo.txt; echo; tail -n +2 extras.m3u) > canais/lista.m3u
       
