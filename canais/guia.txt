@@ -1831,8 +1831,8 @@ guiadetv	globo centro america	TVCentroAmerica.br
 guiadetv	globo integracao uberlandia	TvIntegracaoUberlandia.br
 guiadetv	globo inter tv governador valadares	InterTvDosVales.br
 guiadetv	globo rbs tv erechim	RbsTvErechimTvGlobo.br
-guiadetv	globo rbs porto alegre	RBSTVPortoAlegre.br
 guiadetv	globo rbs tv porto alegre	RBSTVPortoAlegre.br
+guiadetv	globo rbs porto alegre	RBSTVPortoAlegre.br
 guiadetv	globo rbs tv santa rosa	RbsTvSantaRosaTvGlobo.br
 guiadetv	globo rpc cascavel	TvGloboRpcCascavel.br
 guiadetv	globo rpc londrina	RpcLondrina.br
